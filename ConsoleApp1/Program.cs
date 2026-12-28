@@ -10,5 +10,6 @@
         Console.WriteLine("Hello, World!");
         Print();
         Print();
+        Print();
     }
 }
