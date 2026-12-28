@@ -1,4 +1,6 @@
-﻿internal class Program
+﻿using ConsoleApp1.Features;
+
+internal class Program
 {
     static void Print()
     {
@@ -11,5 +13,6 @@
         Print();
         Print();
         Print();
+        Login.Print();
     }
 }
